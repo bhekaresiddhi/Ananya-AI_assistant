@@ -1,0 +1,6 @@
+{
+  "name": "Nīra Beauty Voice Concierge",
+  "description": "Real-time conversational voice customer support and speech studio for Nīra Beauty, an India-based skincare and makeup brand shipping worldwide.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
